@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>GREEN CITY: UDON THANI ADVENTURE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>/*__CSS__*/</style></head><body>
+<canvas id="cv"></canvas>
+<noscript><div id="js-required" role="alert">เกมนี้ต้องเปิด JavaScript เพื่อเล่น</div></noscript>
+<div id="desktop-only"><div class="card"><h2>เล่นได้บนคอมพิวเตอร์เท่านั้น</h2><p>กรุณาเปิดเกมบนคอมพิวเตอร์ที่มีคีย์บอร์ดและเมาส์</p><p>WASD / ลูกศร: เดิน · Shift: วิ่ง · E: โต้ตอบ</p></div></div>
+<div class="scr on" id="menu"><h1 class="visually-hidden">GREEN CITY: UDON THANI ADVENTURE</h1><div class="row" id="mp"></div><div class="sub">AI INSPIRES THE FUTURE</div>
+<div class="row" style="flex-direction:column;width:min(80vw,260px)"><button class="g" id="bNew">เกมใหม่ / New Game</button><button id="bCont">เล่นต่อ / Continue</button><button id="bHow">วิธีเล่น / How to Play</button><button id="bSet">ตั้งค่า / Settings</button></div></div>
+<div class="scr" id="select"><div class="character-select-panel">
+<header class="character-select-heading"><span class="select-eyebrow">GREEN CITY / CHARACTER SETUP</span><h1>เลือกผู้พิทักษ์สีเขียว</h1><p>เลือกตัวละคร แล้วตั้งชื่อก่อนออกผจญภัย</p></header>
+<div class="character-grid">
+<button type="button" class="pick sel" data-c="m" aria-pressed="true"><span class="pick-portrait"><span class="pick-level">PLAYER 01</span><canvas width="120" height="150"></canvas></span><strong>นักเรียนชาย</strong><small>นักสำรวจเมืองสีเขียว</small></button>
+<button type="button" class="pick" data-c="f" aria-pressed="false"><span class="pick-portrait"><span class="pick-level">PLAYER 02</span><canvas width="120" height="150"></canvas></span><strong>นักเรียนหญิง</strong><small>ผู้พิทักษ์ธรรมชาติ</small></button>
+</div>
+<label class="select-name" for="nm">ชื่อตัวละคร</label><input id="nm" maxlength="14" placeholder="พิมพ์ชื่อของคุณ">
+<div class="row select-actions"><button type="button" id="bBack">กลับ</button><button type="button" class="g" id="bGo">เริ่มผจญภัย!</button></div>
+</div></div>
+<div id="hud"><div class="pnl" style="display:flex;gap:8px;align-items:center"><img id="av" alt="ตัวละคร"><div><b id="hn"></b> Lv.<span id="hl"></span><br><img data-art-icon="leaf" alt=""> <span id="hp">0</span> pts</div></div>
+<div class="pnl" style="flex:1;max-width:260px">เมืองยั่งยืน <span id="hs">0</span>%<div class="bar"><i id="hb" style="width:0"></i></div><small id="hm"></small></div><div class="pnl"><img data-art-icon="clock" alt=""> <span id="ht"></span> <img data-art-icon="bag" alt=""> <span id="hi">0</span></div></div>
+<div id="tools"><button id="tMap" aria-label="แผนที่ (M)" aria-keyshortcuts="M" title="แผนที่ (M)"><img data-art-icon="map" alt=""><kbd>M</kbd></button><button id="tInv" aria-label="กระเป๋า (I)" aria-keyshortcuts="I" title="กระเป๋า (I)"><img data-art-icon="bag" alt=""><kbd>I</kbd></button><button id="tJ" aria-label="ภารกิจ (J)" aria-keyshortcuts="J" aria-pressed="false" title="ภารกิจ (J)"><img data-art-icon="journal" alt=""><kbd>J</kbd></button><button id="tGuide" aria-label="เปิด/ปิดตัวช่วยภารกิจ (G)" aria-keyshortcuts="G" aria-pressed="true" title="ตัวช่วยภารกิจ (G)"><canvas id="guideButtonIcon" width="40" height="40" aria-hidden="true"></canvas><kbd>G</kbd></button><button id="tDash" aria-label="สถิติ (Tab)" aria-keyshortcuts="Tab" title="สถิติ (Tab)"><img data-art-icon="dashboard" alt=""><kbd>Tab</kbd></button><button id="tSet" aria-label="ตั้งค่า (Esc)" aria-keyshortcuts="Escape" title="ตั้งค่า (Esc)"><img data-art-icon="settings" alt=""><kbd>Esc</kbd></button></div>
+<div id="guide" aria-live="polite"><div class="guide-head"><canvas id="guideIcon" width="72" height="72" aria-hidden="true"></canvas><div class="guide-copy"><b id="guideTitle"></b><small id="guideProgress"></small></div><button id="guideClose" aria-label="ซ่อนการนำทาง">×</button></div><p id="guideStep"></p><small id="guideDistance"></small></div>
+<div id="bot"><div class="face"><img data-art-icon="bot" alt=""><small>ECO-BOT</small></div><p id="bt"></p><button id="bn">ต่อไป</button></div><div id="toast"></div><div id="hint">WASD / ลูกศร เดิน · Shift วิ่ง · E โต้ตอบ · M แผนที่ · I กระเป๋า · J ภารกิจ · G ตัวช่วย · Tab สถิติ · Esc ตั้งค่า</div>
+<div class="scr modal" id="modal"><div class="card" id="mc"></div></div>
+<template id="pixel-font-license">__FONT_LICENSE__</template>
+<script>/*__JS__*/</script></body></html>
